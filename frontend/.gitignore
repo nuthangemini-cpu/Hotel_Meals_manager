@@ -5,6 +5,7 @@ build/
 .vite/
 coverage/
 *.tsbuildinfo
+.aistudio/
 
 # Package Manager Logs
 npm-debug.log*

@@ -26,7 +26,7 @@ This repository is configured for **three separate Railway services**:
   ```
 - **Start Command** (already set in `backend/Dockerfile` / `backend/Procfile`):
   ```bash
-  gunicorn config.wsgi:application --bind 0.0.0.0:$PORT --workers 3 --timeout 60 --access-logfile - --error-logfile -
+  gunicorn config.wsgi:application --bind 0.0.0.0:$PORT --workers 3 --timeout 60 --no-control-socket --access-logfile - --error-logfile -
   ```
 - **Required Environment Variables**:
   | Variable | Value |
