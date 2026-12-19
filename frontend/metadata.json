@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Meals Manager",
+  "description": "Comprehensive Hotel Business Management & POS SaaS platform for billing, room service, expenses, invoices, payroll, supplier comparison, audit trails, financial reports, and forecasting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

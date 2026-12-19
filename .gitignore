@@ -1,0 +1,66 @@
+# ==================================================
+# Environment Variables & Secrets
+# ==================================================
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# ==================================================
+# Python / Django Backend
+# ==================================================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sqlite3
+db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# ==================================================
+# Node.js / React / Vite Frontend
+# ==================================================
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================================================
+# Generated Data, Backups, Exports & Temp Files
+# ==================================================
+*.log
+*.sql
+*.dump
+*.bak
+*.tmp
+*.temp
+backups/
+exports/
+
+# ==================================================
+# IDE & Operating System Files
+# ==================================================
+.idea/
+.vscode/
+.antigravity/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
