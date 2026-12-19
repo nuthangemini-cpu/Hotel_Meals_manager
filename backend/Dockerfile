@@ -17,8 +17,9 @@ RUN mkdir -p /app/media /app/staticfiles \
        DB_ENGINE=sqlite \
        python manage.py collectstatic --noinput
 
-RUN addgroup --system appgroup && adduser --system --ingroup appgroup appuser \
+RUN addgroup --system appgroup && adduser --system --home /app --ingroup appgroup appuser \
     && chown -R appuser:appgroup /app
+ENV HOME=/app
 USER appuser
 
 EXPOSE 8000
